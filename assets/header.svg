@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#020617"/>
+      <stop offset="0.55" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#020617"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#38BDF8" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <clipPath id="clip"><rect width="1200" height="300" rx="12"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <circle cx="930" cy="145" r="220" fill="url(#glow)">
+      <animate attributeName="r" values="210;230;210" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".75;1;.75" dur="6s" repeatCount="indefinite"/>
+    </circle>
+
+    <g opacity=".12" stroke="#38BDF8" stroke-width="1">
+      <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200"/>
+      <path d="M120 0V300M240 0V300M360 0V300M480 0V300M600 0V300M720 0V300M840 0V300M960 0V300M1080 0V300"/>
+    </g>
+
+    <g stroke="#38BDF8" stroke-width="2" fill="none" opacity=".55">
+      <path d="M780 150C815 150 825 95 860 95H940">
+        <animate attributeName="stroke-dasharray" values="0 260;260 260" dur="3s" repeatCount="indefinite"/>
+      </path>
+      <path d="M780 150C815 150 825 205 860 205H940">
+        <animate attributeName="stroke-dasharray" values="0 260;260 260" dur="3.4s" repeatCount="indefinite"/>
+      </path>
+      <path d="M820 150H1035">
+        <animate attributeName="stroke-dasharray" values="0 230;230 230" dur="2.8s" repeatCount="indefinite"/>
+      </path>
+      <path d="M940 95C985 95 980 65 1020 65M940 205C985 205 980 235 1020 235"/>
+    </g>
+
+    <g fill="#020617" stroke="#38BDF8" stroke-width="2">
+      <circle cx="780" cy="150" r="28"/>
+      <circle cx="860" cy="95" r="10"/>
+      <circle cx="860" cy="205" r="10"/>
+      <circle cx="940" cy="95" r="10"/>
+      <circle cx="940" cy="205" r="10"/>
+      <circle cx="1035" cy="150" r="18"/>
+      <circle cx="1020" cy="65" r="8"/>
+      <circle cx="1020" cy="235" r="8"/>
+    </g>
+
+    <g fill="none" stroke="#06B6D4" opacity=".9">
+      <circle cx="780" cy="150" r="42" stroke-width="1" stroke-dasharray="5 9">
+        <animateTransform attributeName="transform" type="rotate" from="0 780 150" to="360 780 150" dur="18s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="780" cy="150" r="55" stroke-width="1" stroke-dasharray="2 12">
+        <animateTransform attributeName="transform" type="rotate" from="360 780 150" to="0 780 150" dur="24s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <g fill="#2563EB" opacity=".75" filter="url(#soft)">
+      <circle cx="780" cy="150" r="25"/>
+    </g>
+
+    <g fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+      <text x="60" y="83" font-size="17" letter-spacing="5" fill="#38BDF8">AI SECURITY ENGINEERING</text>
+      <text x="60" y="145" font-size="43" font-weight="700">MURILO ARANTES CORREA</text>
+      <text x="60" y="184" font-size="21" fill="#94A3B8">Computer Engineering Student</text>
+      <text x="60" y="222" font-size="16" fill="#06B6D4">ASPIRING AI SECURITY ENGINEER</text>
+    </g>
+
+    <g transform="translate(60 242)" fill="#0F172A" stroke="#2563EB">
+      <rect width="290" height="26" rx="13"/>
+      <rect width="290" height="26" rx="13" fill="#2563EB" opacity=".18">
+        <animate attributeName="width" values="40;290;40" dur="7s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+</svg>
