@@ -1,7 +1,7 @@
 # Murilo Arantes Correa
 
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Murilo Arantes Correa — AI Security and Cybersecurity" />
+  <picture><img src="./assets/header.svg" width="100%" alt="Murilo Arantes Correa — AI Security and Cybersecurity" /></picture>
 </div>
 
 <div align="center">
@@ -36,13 +36,13 @@ APPROACH     Research -> Experiment -> Secure -> Document
 
 | 01 | 02 | 03 |
 |:---:|:---:|:---:|
-| <img src="https://skillicons.dev/icons?i=ai&theme=dark" alt="AI Security" /> | <img src="https://skillicons.dev/icons?i=kali&theme=dark" alt="Cybersecurity" /> | <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" /> |
+| <picture><img src="https://skillicons.dev/icons?i=ai&theme=dark" alt="AI Security" /></picture> | <picture><img src="https://skillicons.dev/icons?i=kali&theme=dark" alt="Cybersecurity" /></picture> | <picture><img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" /></picture> |
 | **AI SECURITY** | **CYBERSECURITY** | **PYTHON DEVELOPMENT** |
 | Learning to identify, analyze, and mitigate vulnerabilities in AI systems. | Studying offensive and defensive security concepts and vulnerability analysis. | Building practical tools, scripts, and automation projects with Python. |
 
 | 04 | 05 |
 |:---:|:---:|
-| <img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Security Research" /> | <img src="https://skillicons.dev/icons?i=github&theme=dark" alt="Continuous Learning" /> |
+| <picture><img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Security Research" /></picture> | <picture><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="Continuous Learning" /></picture> |
 | **SECURITY RESEARCH** | **CONTINUOUS LEARNING** |
 | Exploring prompt injection, jailbreak detection, AI threats, and defensive techniques. | Developing technical knowledge through practical projects and experimentation. |
 
@@ -54,14 +54,14 @@ APPROACH     Research -> Experiment -> Secure -> Document
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" />
-<img src="https://skillicons.dev/icons?i=c&theme=dark" alt="C" />
-<img src="https://skillicons.dev/icons?i=cpp&theme=dark" alt="C++" />
-<img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="VS Code" />
-<img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" />
-<img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" />
-<img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" />
-<img src="https://skillicons.dev/icons?i=windows&theme=dark" alt="Windows" />
+<picture><img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" /></picture>
+<picture><img src="https://skillicons.dev/icons?i=c&theme=dark" alt="C" /></picture>
+<picture><img src="https://skillicons.dev/icons?i=cpp&theme=dark" alt="C++" /></picture>
+<picture><img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="VS Code" /></picture>
+<picture><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" /></picture>
+<picture><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" /></picture>
+<picture><img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" /></picture>
+<picture><img src="https://skillicons.dev/icons?i=windows&theme=dark" alt="Windows" /></picture>
 
 </div>
 
@@ -69,8 +69,8 @@ APPROACH     Research -> Experiment -> Secure -> Document
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/KALI_LINUX-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
-<img src="https://img.shields.io/badge/NMAP-0F172A?style=for-the-badge&logo=nmap&logoColor=38BDF8" alt="Nmap" />
+<picture><img src="https://img.shields.io/badge/KALI_LINUX-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" /></picture>
+<picture><img src="https://img.shields.io/badge/NMAP-0F172A?style=for-the-badge&logo=nmap&logoColor=38BDF8" alt="Nmap" /></picture>
 
 </div>
 
@@ -78,9 +78,9 @@ APPROACH     Research -> Experiment -> Secure -> Document
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/AI_THREAT_DETECTION-020617?style=for-the-badge&logo=probot&logoColor=38BDF8" alt="AI Threat Detection" />
-<img src="https://img.shields.io/badge/PROMPT_INJECTION_RESEARCH-020617?style=for-the-badge&logo=hackthebox&logoColor=06B6D4" alt="Prompt Injection Research" />
-<img src="https://img.shields.io/badge/JAILBREAK_DETECTION-020617?style=for-the-badge&logo=shield&logoColor=2563EB" alt="Jailbreak Detection" />
+<picture><img src="https://img.shields.io/badge/AI_THREAT_DETECTION-020617?style=for-the-badge&logo=probot&logoColor=38BDF8" alt="AI Threat Detection" /></picture>
+<picture><img src="https://img.shields.io/badge/PROMPT_INJECTION_RESEARCH-020617?style=for-the-badge&logo=hackthebox&logoColor=06B6D4" alt="Prompt Injection Research" /></picture>
+<picture><img src="https://img.shields.io/badge/JAILBREAK_DETECTION-020617?style=for-the-badge&logo=shield&logoColor=2563EB" alt="Jailbreak Detection" /></picture>
 
 </div>
 
@@ -94,18 +94,18 @@ APPROACH     Research -> Experiment -> Secure -> Document
 
 **AI Security Analysis Platform — In Development**
 
-<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-2563EB?style=for-the-badge" alt="Status: In Development" />
-<img src="https://img.shields.io/badge/FOCUS-AI%20SECURITY-020617?style=for-the-badge" alt="Focus: AI Security" />
+<picture><img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-2563EB?style=for-the-badge" alt="Status: In Development" /></picture>
+<picture><img src="https://img.shields.io/badge/FOCUS-AI%20SECURITY-020617?style=for-the-badge" alt="Focus: AI Security" /></picture>
 
 Aegis AI explores practical methods for identifying and analyzing potential threats against Artificial Intelligence systems.
 
 **Research areas:** Jailbreak Detection · Prompt Injection Detection · AI Security Analysis · Security Scanning · Threat Identification · Security Reporting
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/AI%20Security-020617?style=flat-square&logo=probot&logoColor=38BDF8" alt="AI Security" />
-<img src="https://img.shields.io/badge/Threat%20Analysis-0F172A?style=flat-square&logo=shield&logoColor=06B6D4" alt="Threat Analysis" />
+<picture><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /></picture>
+<picture><img src="https://img.shields.io/badge/AI%20Security-020617?style=flat-square&logo=probot&logoColor=38BDF8" alt="AI Security" /></picture>
+<picture><img src="https://img.shields.io/badge/Threat%20Analysis-0F172A?style=flat-square&logo=shield&logoColor=06B6D4" alt="Threat Analysis" /></picture>
 
-<img src="https://img.shields.io/badge/Repository-Available%20Soon-94A3B8?style=for-the-badge&logo=github&logoColor=white" alt="Repository: Available Soon" />
+<picture><img src="https://img.shields.io/badge/Repository-Available%20Soon-94A3B8?style=for-the-badge&logo=github&logoColor=white" alt="Repository: Available Soon" /></picture>
 
 </div>
 
@@ -113,8 +113,8 @@ Aegis AI explores practical methods for identifying and analyzing potential thre
 
 A Python banking simulation project developed for programming practice.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/Practice%20Project-0F172A?style=flat-square&logo=python&logoColor=38BDF8" alt="Practice Project" />
+<picture><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /></picture>
+<picture><img src="https://img.shields.io/badge/Practice%20Project-0F172A?style=flat-square&logo=python&logoColor=38BDF8" alt="Practice Project" /></picture>
 
 Repository link to be added after verification.
 
@@ -136,7 +136,7 @@ Repository link to be added after verification.
 |:---:|:---:|:---:|
 | Linux · Windows | Kali Linux · Nmap | Aegis AI |
 
-<img src="https://img.shields.io/badge/RESEARCH-AI%20SECURITY%20%7C%20CYBERSECURITY-020617?style=for-the-badge&logo=hackthebox&logoColor=38BDF8" alt="Research: AI Security and Cybersecurity" />
+<picture><img src="https://img.shields.io/badge/RESEARCH-AI%20SECURITY%20%7C%20CYBERSECURITY-020617?style=for-the-badge&logo=hackthebox&logoColor=38BDF8" alt="Research: AI Security and Cybersecurity" /></picture>
 
 </div>
 
