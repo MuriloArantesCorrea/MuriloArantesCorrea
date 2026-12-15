@@ -55,7 +55,7 @@ APPROACH     Research -> Experiment -> Secure -> Document
 <div align="center">
 
 ![Python](https://skillicons.dev/icons?i=python&theme=dark)
-![C++](https://skillicons.dev/icons?i=cpp&theme=dark)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![VS Code](https://skillicons.dev/icons?i=vscode&theme=dark)
 ![Git](https://skillicons.dev/icons?i=git&theme=dark)
 ![GitHub](https://skillicons.dev/icons?i=github&theme=dark)
@@ -121,22 +121,23 @@ Repository link to be added after verification.
 
 ## System Information
 
-```text
-╔════════════════════════════════════════════════════════════╗
-║                       SYSTEM INFORMATION                   ║
-╠═══════════════════════╦════════════════════════════════════╣
-║ IDENTITY              ║ Murilo Arantes Correa              ║
-║ EDUCATION             ║ Computer Engineering               ║
-║ UNIVERSITY            ║ UCDB                               ║
-║ PRIMARY FOCUS         ║ Artificial Intelligence Security   ║
-║ CAREER TARGET         ║ AI Security Engineer               ║
-║ LANGUAGES             ║ Python / C++                       ║
-║ ENVIRONMENT           ║ Linux / Windows                    ║
-║ SECURITY LAB          ║ Kali Linux / Nmap                  ║
-║ CURRENT PROJECT       ║ Aegis AI                           ║
-║ RESEARCH INTERESTS    ║ AI Security / Cybersecurity        ║
-╚═══════════════════════╩════════════════════════════════════╝
-```
+<div align="center">
+
+| **IDENTITY** | **EDUCATION** | **UNIVERSITY** |
+|:---:|:---:|:---:|
+| Murilo Arantes Correa | Computer Engineering | UCDB |
+
+| **PRIMARY FOCUS** | **CAREER TARGET** | **LANGUAGES** |
+|:---:|:---:|:---:|
+| Artificial Intelligence Security | AI Security Engineer | Python · C++ |
+
+| **ENVIRONMENT** | **SECURITY LAB** | **CURRENT PROJECT** |
+|:---:|:---:|:---:|
+| Linux · Windows | Kali Linux · Nmap | Aegis AI |
+
+![Research](https://img.shields.io/badge/RESEARCH-AI%20SECURITY%20%7C%20CYBERSECURITY-020617?style=for-the-badge&logo=hackthebox&logoColor=38BDF8)
+
+</div>
 
 ---
 
