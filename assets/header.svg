@@ -51,6 +51,23 @@
       <circle cx="1020" cy="235" r="8"/>
     </g>
 
+    <g fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="middle">
+      <text x="780" y="157" font-size="18" font-weight="700" fill="#38BDF8">AI</text>
+    </g>
+
+    <g fill="none" stroke="#06B6D4" stroke-width="2" opacity=".7">
+      <path d="M915 32L943 42V69C943 91 930 108 915 116C900 108 887 91 887 69V42L915 32Z"/>
+      <path d="M903 70L912 79L928 60"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 14;0 0" dur="4s" repeatCount="indefinite"/>
+    </g>
+
+    <g opacity=".45">
+      <rect x="720" y="38" width="2" height="224" fill="#38BDF8">
+        <animate attributeName="x" values="700;1080;700" dur="6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values=".1;.8;.1" dur="6s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
     <g fill="none" stroke="#06B6D4" opacity=".9">
       <circle cx="780" cy="150" r="42" stroke-width="1" stroke-dasharray="5 9">
         <animateTransform attributeName="transform" type="rotate" from="0 780 150" to="360 780 150" dur="18s" repeatCount="indefinite"/>
@@ -65,10 +82,10 @@
     </g>
 
     <g fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
-      <text x="60" y="83" font-size="17" letter-spacing="5" fill="#38BDF8">COMPUTER ENGINEERING</text>
+      <text x="60" y="83" font-size="17" letter-spacing="5" fill="#38BDF8">AI SECURITY &amp; CYBERSECURITY</text>
       <text x="60" y="145" font-size="43" font-weight="700">MURILO ARANTES CORREA</text>
       <text x="60" y="184" font-size="21" fill="#94A3B8">Computer Engineering Student</text>
-      <text x="60" y="222" font-size="16" fill="#06B6D4">CYBERSECURITY • AI • SOFTWARE DEVELOPMENT</text>
+      <text x="60" y="222" font-size="16" fill="#06B6D4">THREAT ANALYSIS • DEFENSE • SECURE AI</text>
     </g>
 
     <g transform="translate(60 242)" fill="#0F172A" stroke="#2563EB">

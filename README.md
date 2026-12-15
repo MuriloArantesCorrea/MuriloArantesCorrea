@@ -55,7 +55,8 @@ APPROACH     Research -> Experiment -> Secure -> Document
 <div align="center">
 
 ![Python](https://skillicons.dev/icons?i=python&theme=dark)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C](https://skillicons.dev/icons?i=c&theme=dark)
+![C++](https://skillicons.dev/icons?i=cpp&theme=dark)
 ![VS Code](https://skillicons.dev/icons?i=vscode&theme=dark)
 ![Git](https://skillicons.dev/icons?i=git&theme=dark)
 ![GitHub](https://skillicons.dev/icons?i=github&theme=dark)
@@ -104,7 +105,7 @@ Aegis AI explores practical methods for identifying and analyzing potential thre
 ![AI Security](https://img.shields.io/badge/AI%20Security-020617?style=flat-square&logo=probot&logoColor=38BDF8)
 ![Threat Analysis](https://img.shields.io/badge/Threat%20Analysis-0F172A?style=flat-square&logo=shield&logoColor=06B6D4)
 
-[![Repository](https://img.shields.io/badge/Repository-Available%20Soon-94A3B8?style=for-the-badge&logo=github&logoColor=white)](#)
+![Repository](https://img.shields.io/badge/Repository-Available%20Soon-94A3B8?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
 
@@ -129,7 +130,7 @@ Repository link to be added after verification.
 
 | **PRIMARY FOCUS** | **CAREER TARGET** | **LANGUAGES** |
 |:---:|:---:|:---:|
-| Artificial Intelligence Security | AI Security Engineer | Python · C++ |
+| Artificial Intelligence Security | AI Security Engineer | Python · C · C++ |
 
 | **ENVIRONMENT** | **SECURITY LAB** | **CURRENT PROJECT** |
 |:---:|:---:|:---:|
