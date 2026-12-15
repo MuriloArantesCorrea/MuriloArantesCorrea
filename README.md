@@ -1,13 +1,7 @@
 # Murilo Arantes Correa
 
 <div align="center">
-
-| **AI SECURITY & CYBERSECURITY** |
-|:---:|
-| # MURILO ARANTES CORREA |
-| **Computer Engineering Student** |
-| `THREAT ANALYSIS` · `DEFENSE` · `SECURE AI` |
-
+  <img src="./assets/header.svg" width="100%" alt="Murilo Arantes Correa — AI Security and Cybersecurity" />
 </div>
 
 <div align="center">

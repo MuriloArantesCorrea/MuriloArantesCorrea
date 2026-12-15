@@ -1,98 +1,119 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
       <stop stop-color="#020617"/>
-      <stop offset="0.55" stop-color="#0F172A"/>
+      <stop offset=".48" stop-color="#07152D"/>
       <stop offset="1" stop-color="#020617"/>
     </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
     <radialGradient id="glow">
-      <stop stop-color="#38BDF8" stop-opacity=".20"/>
+      <stop stop-color="#38BDF8" stop-opacity=".28"/>
       <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
     </radialGradient>
-    <filter id="soft">
-      <feGaussianBlur stdDeviation="7"/>
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="12"/>
     </filter>
-    <clipPath id="clip"><rect width="1200" height="300" rx="12"/></clipPath>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#38BDF8" flood-opacity=".35"/>
+    </filter>
+    <clipPath id="frame"><rect width="1200" height="320" rx="14"/></clipPath>
   </defs>
 
-  <g clip-path="url(#clip)">
-    <rect width="1200" height="300" fill="url(#bg)"/>
-    <circle cx="930" cy="145" r="220" fill="url(#glow)">
-      <animate attributeName="r" values="210;230;210" dur="8s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values=".75;1;.75" dur="6s" repeatCount="indefinite"/>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <circle cx="955" cy="160" r="220" fill="url(#glow)">
+      <animate attributeName="r" values="205;235;205" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".65;1;.65" dur="5s" repeatCount="indefinite"/>
     </circle>
 
-    <g opacity=".12" stroke="#38BDF8" stroke-width="1">
-      <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200"/>
-      <path d="M120 0V300M240 0V300M360 0V300M480 0V300M600 0V300M720 0V300M840 0V300M960 0V300M1080 0V300"/>
+    <g stroke="#38BDF8" stroke-width="1" opacity=".1">
+      <path d="M0 40H1200M0 80H1200M0 120H1200M0 160H1200M0 200H1200M0 240H1200M0 280H1200"/>
+      <path d="M80 0V320M160 0V320M240 0V320M320 0V320M400 0V320M480 0V320M560 0V320M640 0V320M720 0V320M800 0V320M880 0V320M960 0V320M1040 0V320M1120 0V320"/>
     </g>
 
-    <g stroke="#38BDF8" stroke-width="2" fill="none" opacity=".55">
-      <path d="M780 150C815 150 825 95 860 95H940">
-        <animate attributeName="stroke-dasharray" values="0 260;260 260" dur="3s" repeatCount="indefinite"/>
-      </path>
-      <path d="M780 150C815 150 825 205 860 205H940">
-        <animate attributeName="stroke-dasharray" values="0 260;260 260" dur="3.4s" repeatCount="indefinite"/>
-      </path>
-      <path d="M820 150H1035">
-        <animate attributeName="stroke-dasharray" values="0 230;230 230" dur="2.8s" repeatCount="indefinite"/>
-      </path>
-      <path d="M940 95C985 95 980 65 1020 65M940 205C985 205 980 235 1020 235"/>
+    <g fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" opacity=".22">
+      <text x="720" y="34">01001101 01000001 01000011 01001000 01001001 01001110 01000101</text>
+      <text x="770" y="302">10110110 01101001 01010011 01101011 01000101 01000011</text>
+    </g>
+
+    <g fill="none" stroke-linecap="round">
+      <g stroke="#38BDF8" stroke-width="2" opacity=".7">
+        <path d="M762 162H820L848 134H904"/>
+        <path d="M762 162H818L846 192H906"/>
+        <path d="M762 162H842L875 104H948"/>
+        <path d="M762 162H842L877 220H958"/>
+        <path d="M904 134L978 92L1060 118"/>
+        <path d="M906 192L982 236L1068 206"/>
+        <path d="M948 104L1044 58"/>
+        <path d="M958 220L1052 268"/>
+        <animate attributeName="stroke-dasharray" values="0 380;380 380" dur="4s" repeatCount="indefinite"/>
+      </g>
+      <g stroke="#06B6D4" stroke-width="1.5" opacity=".45">
+        <path d="M820 134V84L878 52H1018"/>
+        <path d="M818 192V250L880 280H1018"/>
+        <animate attributeName="stroke-dasharray" values="0 420;420 420" dur="5s" repeatCount="indefinite"/>
+      </g>
     </g>
 
     <g fill="#020617" stroke="#38BDF8" stroke-width="2">
-      <circle cx="780" cy="150" r="28"/>
-      <circle cx="860" cy="95" r="10"/>
-      <circle cx="860" cy="205" r="10"/>
-      <circle cx="940" cy="95" r="10"/>
-      <circle cx="940" cy="205" r="10"/>
-      <circle cx="1035" cy="150" r="18"/>
-      <circle cx="1020" cy="65" r="8"/>
-      <circle cx="1020" cy="235" r="8"/>
+      <circle cx="762" cy="162" r="28" filter="url(#shadow)"/>
+      <circle cx="848" cy="134" r="10"/>
+      <circle cx="846" cy="192" r="10"/>
+      <circle cx="875" cy="104" r="10"/>
+      <circle cx="877" cy="220" r="10"/>
+      <circle cx="978" cy="92" r="12"/>
+      <circle cx="982" cy="236" r="12"/>
+      <circle cx="1060" cy="118" r="10"/>
+      <circle cx="1068" cy="206" r="10"/>
+      <circle cx="1044" cy="58" r="8"/>
+      <circle cx="1052" cy="268" r="8"/>
     </g>
 
-    <g fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" text-anchor="middle">
-      <text x="780" y="157" font-size="18" font-weight="700" fill="#38BDF8">AI</text>
+    <g fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700" text-anchor="middle">
+      <text x="762" y="168">AI</text>
     </g>
 
-    <g fill="none" stroke="#06B6D4" stroke-width="2" opacity=".7">
-      <path d="M915 32L943 42V69C943 91 930 108 915 116C900 108 887 91 887 69V42L915 32Z"/>
-      <path d="M903 70L912 79L928 60"/>
-      <animateTransform attributeName="transform" type="translate" values="0 0;0 14;0 0" dur="4s" repeatCount="indefinite"/>
-    </g>
-
-    <g opacity=".45">
-      <rect x="720" y="38" width="2" height="224" fill="#38BDF8">
-        <animate attributeName="x" values="700;1080;700" dur="6s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values=".1;.8;.1" dur="6s" repeatCount="indefinite"/>
-      </rect>
-    </g>
-
-    <g fill="none" stroke="#06B6D4" opacity=".9">
-      <circle cx="780" cy="150" r="42" stroke-width="1" stroke-dasharray="5 9">
-        <animateTransform attributeName="transform" type="rotate" from="0 780 150" to="360 780 150" dur="18s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="780" cy="150" r="55" stroke-width="1" stroke-dasharray="2 12">
-        <animateTransform attributeName="transform" type="rotate" from="360 780 150" to="0 780 150" dur="24s" repeatCount="indefinite"/>
+    <g transform="translate(908 120)" fill="none" stroke="#06B6D4" stroke-width="3" filter="url(#shadow)">
+      <path d="M60 0L112 19V67C112 106 91 137 60 150C29 137 8 106 8 67V19L60 0Z"/>
+      <path d="M38 77L53 92L84 57" stroke="#38BDF8" stroke-width="5"/>
+      <circle cx="60" cy="72" r="44" stroke="#38BDF8" stroke-width="1" stroke-dasharray="5 10" opacity=".55">
+        <animateTransform attributeName="transform" type="rotate" from="0 60 72" to="360 60 72" dur="12s" repeatCount="indefinite"/>
       </circle>
     </g>
 
-    <g fill="#2563EB" opacity=".75" filter="url(#soft)">
-      <circle cx="780" cy="150" r="25"/>
-    </g>
-
-    <g fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
-      <text x="60" y="83" font-size="17" letter-spacing="5" fill="#38BDF8">AI SECURITY &amp; CYBERSECURITY</text>
-      <text x="60" y="145" font-size="43" font-weight="700">MURILO ARANTES CORREA</text>
-      <text x="60" y="184" font-size="21" fill="#94A3B8">Computer Engineering Student</text>
-      <text x="60" y="222" font-size="16" fill="#06B6D4">THREAT ANALYSIS • DEFENSE • SECURE AI</text>
-    </g>
-
-    <g transform="translate(60 242)" fill="#0F172A" stroke="#2563EB">
-      <rect width="290" height="26" rx="13"/>
-      <rect width="290" height="26" rx="13" fill="#2563EB" opacity=".18">
-        <animate attributeName="width" values="40;290;40" dur="7s" repeatCount="indefinite"/>
+    <g opacity=".6">
+      <rect x="690" y="30" width="2" height="260" fill="url(#cyan)">
+        <animate attributeName="x" values="690;1140;690" dur="7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values=".08;.85;.08" dur="7s" repeatCount="indefinite"/>
       </rect>
+      <rect x="690" y="30" width="80" height="260" fill="url(#glow)" filter="url(#blur)">
+        <animate attributeName="x" values="650;1100;650" dur="7s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+      <g transform="translate(60 48)">
+        <rect width="196" height="30" rx="15" fill="#0F172A" stroke="#2563EB"/>
+        <circle cx="18" cy="15" r="5" fill="#38BDF8">
+          <animate attributeName="opacity" values=".3;1;.3" dur="2s" repeatCount="indefinite"/>
+        </circle>
+        <text x="34" y="20" fill="#38BDF8" font-size="13" font-weight="700" letter-spacing="2">SYSTEM SECURED</text>
+      </g>
+
+      <text x="60" y="132" fill="#E2E8F0" font-size="45" font-weight="700" letter-spacing="1">MURILO ARANTES CORREA</text>
+      <text x="60" y="171" fill="#94A3B8" font-size="20">Computer Engineering Student</text>
+      <text x="60" y="215" fill="#38BDF8" font-size="17" font-weight="700" letter-spacing="4">AI SECURITY • CYBERSECURITY • DEFENSE</text>
+
+      <g transform="translate(60 242)">
+        <rect width="480" height="34" rx="17" fill="#07152D" stroke="#2563EB"/>
+        <rect width="130" height="34" rx="17" fill="#2563EB" opacity=".35">
+          <animate attributeName="width" values="80;480;80" dur="7s" repeatCount="indefinite"/>
+        </rect>
+        <text x="24" y="22" fill="#CBD5E1" font-size="12" letter-spacing="1.5">THREAT ANALYSIS  /  SECURE INTELLIGENCE</text>
+      </g>
     </g>
   </g>
 </svg>
